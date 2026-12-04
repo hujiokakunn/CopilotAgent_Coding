@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+
+# Secrets & local config
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+*.swp
+*.tmp
